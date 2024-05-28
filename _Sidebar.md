@@ -1,9 +1,9 @@
 # 🍳 INDIE:RO
 
-- [🌱 인디로 서비스 소개](https://github.com/hae-on/INDIE-RO/wiki)
+- [🌱 인디로 서비스 소개](https://github.com/INDIE-RO/INDIE-RO/wiki)
 
 ## 공통
-- [🦥 Git Branch 전략 및 Git Commit 컨벤션](https://github.com/hae-on/INDIE-RO/wiki/%F0%9F%A6%A5-Git-Branch-%EC%A0%84%EB%9E%B5-%EB%B0%8F-Git-Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [🦥 Git Branch 전략 및 Git Commit 컨벤션](https://github.com/INDIE-RO/INDIE-RO/wiki/%F0%9F%A6%A5-Git-Branch-%EC%A0%84%EB%9E%B5-%EB%B0%8F-Git-Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 프론트엔드
 
