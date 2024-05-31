@@ -1,6 +1,4 @@
-# 📝 코드 컨벤션
-
-INDIE:RO 프론트엔드팀의 기본적인 코드 컨벤션은 [TOAST UI 코드 컨벤션](https://ui.toast.com/fe-guide/ko_CODING-CONVENTION)과 [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)를 따르고 있습니다.
+**INDIE:RO** 프론트엔드팀의 기본적인 코드 컨벤션은 [TOAST UI 코드 컨벤션](https://ui.toast.com/fe-guide/ko_CODING-CONVENTION)과 [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)를 따르고 있습니다.
 
 ## 1. 네이밍
 
